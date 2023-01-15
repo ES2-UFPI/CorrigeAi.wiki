@@ -1,2 +1,2 @@
-# CorrigeAi
-* Equipe
+* Integrantes
+
