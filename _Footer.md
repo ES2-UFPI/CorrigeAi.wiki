@@ -1,1 +1,1 @@
-## Equipe
+# Equipe
