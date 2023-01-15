@@ -1,4 +1,0 @@
-# Equipe
-* Lucas Guimaraes
-* Joao Vitor
-* Matheus Henrique
