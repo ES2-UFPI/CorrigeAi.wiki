@@ -17,6 +17,5 @@ Baixe a versão LTS para garantir a estabilidade e compatibilidade da aplicaçã
 Após baixar execute o instalador e prossiga. Logo mais, verifique se instalou tudo corrtamente, abrindo o prompt de comandos e digitando:
 ```
 node -v  
-npm -v 
-```
+npm -v ```
 Se tudo ocorreu bem, a versão instalada vai ser mostrada.
