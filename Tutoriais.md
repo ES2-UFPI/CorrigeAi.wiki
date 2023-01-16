@@ -26,6 +26,8 @@ Apresentando brevemente o que é React, esse é um framework de javascript usado
 
 Com essa ideia de componentes, é possível fazer a reutilização dos mesmos durante a criação. Tornando-o flexível.
 
+Uma das formas de iniciar um projeto em React é usando o **Create-react-app**, usando o "npx" que é é um [package runner que vem com npm 5.2+](https://medium.com/@maybekatz/introducing-npx-an-npm-package-runner-55f7d4bd282b)..
+
 
 
 
