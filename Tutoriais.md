@@ -16,5 +16,7 @@ Baixe a versão LTS para garantir a estabilidade e compatibilidade da aplicaçã
 
 Após a instalação do node verifique se instalou tudo corretamente, abrindo o console do node e digitando os comandos.
 
-`node -v  
-npm -v `
+`
+node -v  
+npm -v 
+`
