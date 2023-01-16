@@ -20,5 +20,6 @@ node -v
 npm -v 
 ```
 Se tudo ocorreu bem, a versão instalada vai ser mostrada.
+
 ![image](https://user-images.githubusercontent.com/62776981/212576197-8b41473f-6347-4682-994c-5cbea517965c.png)
 
