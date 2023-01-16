@@ -23,6 +23,7 @@ Se tudo ocorreu bem, a versão instalada vai ser mostrada.
 
 ## Iniciando o projeto em React 
 Apresentando brevemente o que é React, esse é um framework de javascript usado para criação de interfaces. Ele é baseado em componentes, onde uma tela é composta por eles, e podem ser manipuladas individualmente. Dessa forma, facilitando a construção das interfaces. 
+
 Com essa ideia de componentes, é possível fazer a reutilização dos mesmos durante a criação. Tornando-o flexível.
 
 
