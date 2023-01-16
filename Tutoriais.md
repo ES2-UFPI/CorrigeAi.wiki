@@ -30,7 +30,9 @@ Uma das formas de iniciar um projeto em React é usando o **Create-react-app**, 
 ```
 npx create-react-app my-app
 ```
+![image](https://user-images.githubusercontent.com/62776981/212579352-3749d51c-161e-46b1-ada0-294e438bef23.png)
 
+Com isso terá uma estrutura de projeto react pronta. Entretanto, nossa aplicação vai usar o React usando typescript, 
 
 
 
