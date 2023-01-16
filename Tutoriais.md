@@ -30,7 +30,12 @@ Uma das formas de iniciar um projeto em React é usando o **Create-react-app**, 
 ```
 npx create-react-app my-app
 ```
-Dessa maneira, o projeto React vai estar pronto para rodar. 
+Dessa maneira, o projeto React vai estar pronto para rodar. Basta entrar no diretório do projeto, e usar o comando: 
+
+```
+cd my-app 
+npm start
+``` 
 
 Entretanto, nossa aplicação vai usar o React com typescript, para podermos obter tipagem estática, que não seria possível usando com o javascript. 
 
