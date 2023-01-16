@@ -30,10 +30,14 @@ Uma das formas de iniciar um projeto em React é usando o **Create-react-app**, 
 ```
 npx create-react-app my-app
 ```
-Dessa maneira, seu projeto React vai estar pronto para rodar. Entretanto, nossa aplicação vai usar o React com typescript, que exige uma forma diferente no uso do comando. Acrescentando o ```--template typescript``` o comando ficaria da seguinte forma: 
+Dessa maneira, o projeto React vai estar pronto para rodar. 
+
+Entretanto, nossa aplicação vai usar o React com typescript, para podermos obter tipagem estática, que não seria possível usando com o javascript. Dessa forma, exige uma maneira diferente no uso do comando. Acrescentando o ```--template typescript``` o comando ficaria da seguinte forma: 
 ```
 npx create-react-app my-app --template typescript
 ```
+![image](https://user-images.githubusercontent.com/62776981/212580741-bf839ae0-4448-4367-9d9b-aa67c39c2abb.png)
+
 
 
 
