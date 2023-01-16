@@ -14,8 +14,9 @@ A instalação é simples, basta acessar o link [Node](https://nodejs.org/pt-br/
 
 Baixe a versão LTS para garantir a estabilidade e compatibilidade da aplicação.
 
-Após a instalação do node verifique se instalou tudo corretamente, abrindo o console do node e digitando os comandos.
+Após baixar execute o instalador e prossiga. Logo mais, verifique se instalou tudo corrtamente, abrindo o prompt de comandos e digitando:
 ```
 node -v  
 npm -v 
 ```
+Se tudo ocorreu bem, a versão instalada vai ser mostrada.
