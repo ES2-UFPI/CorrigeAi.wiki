@@ -9,5 +9,6 @@ Primeiramente vamos instalar o editor de código em nossa maquina, escolhemos o 
 Para nossa aplicação escolhemos trabalhar com framework **React** para o front-end e **NodeJS** no back-end. Consequentemente, precisamos instalar o Node em nossa maquina para conseguir rodar nossa aplicação localmente.
 
 A instalação é simples, basta acessar o link [Node](https://nodejs.org/pt-br/) para acessar a documentação, e baixar o Node.
+
 ![image](https://user-images.githubusercontent.com/62776981/212575259-e6bd7499-d9dc-4018-9ceb-fd67391bb691.png)
 
