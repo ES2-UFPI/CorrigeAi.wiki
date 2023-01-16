@@ -37,6 +37,7 @@ cd my-app
 npm start
 ``` 
 
+## Com typescript
 Entretanto, nossa aplicação vai usar o React com typescript, para podermos obter tipagem estática, que não seria possível usando com o javascript. 
 
 Dessa forma, exige uma maneira diferente no uso do comando. Acrescentando o ```--template typescript```. Isso, vai alterar o formato dos arquivos para .tsx ao invés de .js, além da criação do arquivo tsconfig.json, que são as configurações do typescript dentro do projeto. Logo, o comando ficaria da seguinte forma: 
