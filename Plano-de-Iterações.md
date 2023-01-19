@@ -7,7 +7,6 @@
 | Data | Versão | Descrição | Ator
 | --- | --- | --- | ---|
 | 18/01/2023 | 0.1 | Sprint 1: Planejamento | [JaumVitor](https://github.com/JaumVitor)|
-| 18/01/2023 | 0.2 | Sprint 1: Avaliação de Desempenho | [Estevam Amorim](https://github.com/EstevamAmorim) |
 |  | ... |  |  
 
 
@@ -16,18 +15,18 @@
 ## Informações do Sprint
 | Descrição | Valor |
 |:--- |:--- |
-| Data de Início | 09/12/2020|
-| Data de Término| 23/12/2020 |
-| Total de Pontos | 19 |
-| Duração | 14 dias |
-| Líder | [Estevam Amorim](https://github.com/EstevamAmorim) |
+| Data de Início | 18/01/2023 |
+| Data de Término| 30/01/2023 |
+| Total de Pontos | x |
+| Duração | 12 dias |
+| Líder | [Matheus Henrique](https://github.com/fullpistoladev) |
 
 ## Papéis
 | Papel | Nome |
 |:---|:---|
-| Desenvolvedor e Avaliador |[Carlos Daniel](https://github.com/carlosdac)|
-| Desenvolvedor e Avaliador |[Daniel Dantas](https://github.com/DanielDantasL)|
-| Desenvolvedor e Avaliador |[Estevam Amorim](https://github.com/EstevamAmorim)|
+| Desenvolvedor e Avaliador |[João Vitor](https://github.com/JaumVitor)|
+| Desenvolvedor e Avaliador |[Matheus Henrique](https://github.com/fullpistoladev)|
+| Desenvolvedor e Avaliador |[Lucas](https://github.com/Lucasgfortes)|
 
 ## História Planejada do Sprint
 | Backlog Item | Atividade | Issues | Pontos | Responsável| Finalizada
