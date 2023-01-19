@@ -15,8 +15,8 @@
 ## Informações do Sprint
 | Descrição | Valor |
 |:--- |:--- |
-| Data de Início | 18/01/2023 |
-| Data de Término| 30/01/2023 |
+| Data de Início | 24/01/2023 |
+| Data de Término| 3/02/2023 |
 | Total de Pontos | 34 |
 | Duração | 12 dias |
 | Líder | [Matheus Henrique](https://github.com/fullpistoladev) |
