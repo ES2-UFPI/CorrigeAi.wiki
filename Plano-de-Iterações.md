@@ -26,7 +26,7 @@
 |:---|:---|
 | Desenvolvedor e Avaliador |[João Vitor](https://github.com/JaumVitor)|
 | Desenvolvedor e Avaliador |[Matheus Henrique](https://github.com/fullpistoladev)|
-| Desenvolvedor e Avaliador |[Lucas](https://github.com/Lucasgfortes)|
+| Desenvolvedor e Avaliador |[Lucas Fortes](https://github.com/Lucasgfortes)|
 
 ## História Planejada do Sprint
 | Backlog Item | Atividade | Issues | Pontos | Responsável| Finalizada
