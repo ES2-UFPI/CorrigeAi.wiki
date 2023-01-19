@@ -287,4 +287,4 @@ npm run dev - Este comando ativará um servidor de desenvolvimento em http://loc
 
 npm run start - Ele iniciará o servidor de produção em http://localhost:3000 após a construção do projeto.
 
-A partir de agora, você podemos usá-lo como padrão para qualquer projeto Node.js futuro.
+A partir de agora, podemos usá-lo como padrão para qualquer projeto Node.js futuro.
