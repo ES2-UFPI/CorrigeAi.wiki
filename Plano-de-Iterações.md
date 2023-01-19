@@ -31,8 +31,8 @@
 ## História Planejada do Sprint
 | Backlog Item | Atividade | Issues | Pontos | Responsável| Finalizada
 |:---|:---|:---|:--- |:---|:---|
-1- Cadastro de Provas ou Tarefas | Criar endpoint para adicionar novas provas ou tarefas para na turma | #1 | 7 | [João Vitor ](https://github.com/JaumVitor)| <ul><li>[ ] </li></ul>|
-2- Cadastro de Provas ou Tarefas | Criar endpoint para adicionar novas provas ou tarefas para na turma | #1 | 7 | [João Vitor ](https://github.com/JaumVitor)| <ul><li>[ ] </li></ul>|
+1- Cadastro de Provas ou Tarefas | Criar endpoint para adicionar novas provas ou tarefas para na turma | #1 | 3 | [João Vitor ](https://github.com/JaumVitor)| <ul><li>[ ] </li></ul>|
+2- Responder provas/tarefas | Exibir tela para o aluno responder as provas ou tarefas | #2 | 2 | [João Vitor ](https://github.com/JaumVitor)| <ul><li>[ ] </li></ul>|
 
 ## Avaliação do Desempenho
 | Membro | Desempenho | Avaliação
