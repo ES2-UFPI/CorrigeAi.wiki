@@ -34,12 +34,13 @@
 1- Cadastro de Provas ou Tarefas | Criar endpoint para adicionar novas provas ou tarefas na turma | #1 | 3 | [João Vitor ](https://github.com/JaumVitor)| <ul><li>[ ] </li></ul>|
 1- Cadastro de Provas ou Tarefas| Exibir tela para vizualizar todas provas ou tarefas cadastradas na turma | #1 | 2 | [João Vitor ](https://github.com/JaumVitor)| <ul><li>[ ] </li></ul>|
 2- Responder provas/tarefas | Exibir tela para o aluno responder as provas ou tarefas e redirecionar para api PLN | #2 | 2 | [João Vitor ](https://github.com/JaumVitor)| <ul><li>[ ] </li></ul>|
-3- Responder provas/tarefas | Criar um endpoint que irá lidar com as respostas e expectativas de respostas das questões discursivas irá retornar a probabilidade da questao está certa ou errada. | #2 | 12 | [João Vitor ](https://github.com/JaumVitor)| <ul><li>[ ] </li></ul>|
+3- Responder provas/tarefas | Criar um endpoint que irá lidar com as respostas e expectativas de respostas das questões discursivas irá retornar a probabilidade da questão está certa ou errada. | #2 | 12 | [João Vitor ](https://github.com/JaumVitor)| <ul><li>[ ] </li></ul>|
 4- Cadastrar Professor | Criar endpoint responsável pelo armazenamento dos dados do Professor em meio persistente | #2 | 2 | [João Vitor ](https://github.com/JaumVitor)| <ul><li>[ ] </li></ul>|
+4- Cadastrar Professor | Criar tela de cadastramento do Professor | #2 | 2 | [João Vitor ](https://github.com/JaumVitor)| <ul><li>[ ] </li></ul>|
 5- Cadastrar Aluno | Criar endpoint para salvar os dados do Aluno em meio persistente | #2 | 3 | [João Vitor ](https://github.com/JaumVitor)| <ul><li>[ ] </li></ul>|
 5- Cadastrar Aluno | Exibir tela para cadastramento do aluno | #2 | 2 | [João Vitor ](https://github.com/JaumVitor)| <ul><li>[ ] </li></ul>|
 6- Cadastrar participantes | Criar endpoint responsável pela adição de novos integrantes na turma | #2 | 3 | [João Vitor ](https://github.com/JaumVitor)| <ul><li>[ ] </li></ul>|
-6- Interface de cadastro dos participantes | Exibir tela para cadastramento de novos participantes na turma | #2 | 2 | [João Vitor ](https://github.com/JaumVitor)| <ul><li>[ ] </li></ul>|
+6- Cadastrar participantes | Exibir tela para cadastramento de novos participantes na turma | #2 | 2 | [João Vitor ](https://github.com/JaumVitor)| <ul><li>[ ] </li></ul>|
 
 
 ## Avaliação do Desempenho
