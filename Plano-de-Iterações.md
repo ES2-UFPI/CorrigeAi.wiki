@@ -35,8 +35,8 @@
 2- Responder provas/tarefas | Exibir tela para o aluno responder as provas ou tarefas | #2 | 2 | [João Vitor ](https://github.com/JaumVitor)| <ul><li>[ ] </li></ul>|
 3- Interface PLN | Criar um endpoint que irá lidar com as respostas e expectativas de respostas das questões discursivas irá retornar a probabilidade da questao está certa ou errada. | #2 | 2 | [João Vitor ](https://github.com/JaumVitor)| <ul><li>[ ] </li></ul>|
 4- Cadastrar Professor | Criar endpoint responsável pelo armazenamento dos dados do Professor em meio persistente | #2 | 2 | [João Vitor ](https://github.com/JaumVitor)| <ul><li>[ ] </li></ul>|
-5- Cadastrar Aluno | Criar endpoint responsável pelo armazenamento dos dados do Aluno em meio persistente | #2 | 2 | [João Vitor ](https://github.com/JaumVitor)| <ul><li>[ ] </li></ul>|
-6- Cadastrar participantes | Criar endpoint responsável para lidar com a adição de novos integrantes na turma | #2 | 2 | [João Vitor ](https://github.com/JaumVitor)| <ul><li>[ ] </li></ul>|
+5- Cadastrar Aluno | Criar endpoint para salvar os dados do Aluno em meio persistente | #2 | 2 | [João Vitor ](https://github.com/JaumVitor)| <ul><li>[ ] </li></ul>|
+6- Cadastrar participantes | Criar endpoint responsável pela adição de novos integrantes na turma | #2 | 2 | [João Vitor ](https://github.com/JaumVitor)| <ul><li>[ ] </li></ul>|
 
 
 ## Avaliação do Desempenho
