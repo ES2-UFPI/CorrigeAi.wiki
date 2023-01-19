@@ -6,10 +6,8 @@
 # Histórico de revisões deste documento
 | Data | Versão | Descrição | Ator
 | --- | --- | --- | ---|
-| 06/12/2020 | 0.1 | Sprint 1: Planejamento | [Estevam Amorim](https://github.com/EstevamAmorim) |
-| 03/01/2021 | 0.2 | Sprint 1: Correção Planejamento | [Estevam Amorim](https://github.com/EstevamAmorim) |
-| 05/01/2021 | 0.3 | Sprint 1: Avaliação de Desempenho | [Estevam Amorim](https://github.com/EstevamAmorim) |
-| 06/01/2021 | 0.4 | Sprint 1: Review e Retrospective | [Daniel Dantas](https://github.com/DanielDantasL)  |
+| 18/01/2023 | 0.1 | Sprint 1: Planejamento | [JaumVitor](https://github.com/JaumVitor)|
+| 18/01/2023 | 0.2 | Sprint 1: Avaliação de Desempenho | [Estevam Amorim](https://github.com/EstevamAmorim) |
 |  | ... |  |  
 
 
