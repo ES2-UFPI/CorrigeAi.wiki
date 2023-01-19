@@ -7,7 +7,7 @@
 | Data | Versão | Descrição | Ator
 | --- | --- | --- | ---|
 | 18/01/2023 | 0.1 | Sprint 1: Planejamento | [JaumVitor](https://github.com/JaumVitor)|
-|  | ... |  |  
+| 18/01/2023 | 0.2 | Sprint 1: Planejamento | [Matheus Henrique](https://github.com/fullpistoladev)| 
 
 
 # 1º Iteração
