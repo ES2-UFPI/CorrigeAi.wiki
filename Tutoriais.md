@@ -211,4 +211,80 @@ Por fim, escutaremos uma porta para que possamos executar nosso aplicativo em um
 
 ### Etapa 6: definir as configurações do TypeScript
 
+Agora, é hora de definir nossas configurações de TypeScript no arquivo tsconfig.json para o projeto. O compilador TypeScript usará essas configurações para compilar o código em JavaScript.
 
+Dentro desse arquivo, há um campo obrigatório chamado compilerOptions. Estas são as opções que iremos configurar neste campo:
+
+target - nos permite especificar a versão de destino do JavaScript que o compilador produzirá.
+módulo - Especifica um gerenciador de módulo no código JavaScript compilado. Ele suporta CommonJS que é padrão em Node.js
+outDir - Define um diretório de saída onde o compilador armazenará todos os arquivos JavaScript compilados.
+rootDir - Especifica o diretório raiz dos arquivos de entrada. Todos os arquivos TypeScript ficarão dentro desse diretório.
+estrito - Se for definido como verdadeiro, habilitará todas as opções de verificação de tipo estrito.
+moduleResolution - Especifique a estratégia de resolução do módulo.
+esModuleInterop - Permite compilar módulos ES6 para módulos CommonJS em Node.js
+skipLibCheck - Se for definido como true, ignorará a verificação de tipo dos arquivos de declaração de biblioteca padrão.
+forceConsistentCasingInFileNames - Se for definido como true, habilitará a nomenclatura de arquivo com distinção entre maiúsculas e minúsculas.
+
+Quando removermos todos os comentários do arquivo tsconfig.json, ele ficará mais ou menos assim:
+
+```
+{
+    "compilerOptions": {
+        "target": "ES2015",
+        "module": "commonjs",
+        "outDir": "./dist",
+        "rootDir": "./src",
+        "strict": true,
+        "moduleResolution": "node",
+        "esModuleInterop": true,
+        "skipLibCheck": true,
+        "forceConsistentCasingInFileNames": true
+    },
+    "include": ["./src"]
+}
+
+```
+
+Por padrão, o destino é definido como "es5", estamos configurando-o como "ES2015". 
+
+Como rootDir, vamos especificar o diretório src que foi criado. Isso significa estamos dizendo ao compilador que todos os arquivos TypeScript ficarão dentro desse diretório.
+
+Quando definimos um diretório como nosso rootDir, temos que adicionar um campo adicional ao lado do campo compilerOptions que é incluído.
+
+Este campo de inclusão é um array. Aqui, também temos que especificar o caminho da nossa pasta src. Dessa forma, o compilador compilará apenas os arquivos TypeScript que estiverem dentro desse diretório.
+
+Caso contrário, o compilador também tentará compilar qualquer arquivo TypeScript fora do diretório src e dará um erro.
+
+### Etapa 7: adicionar scripts para criar projetos Node.js e TypeScript
+
+No Node.js, os scripts são os comandos usados para executar diferentes tarefas. Podemos adicionar diferentes scripts no arquivo package.json.
+
+Para este projeto, adicionaremos 3 scripts:
+
+build - Construirá nosso projeto para produção.
+dev - Vai rodar nosso projeto de desenvolvimento. Se você atualizar seu código, ele reiniciará automaticamente o servidor.
+start - Ele iniciará o servidor de produção após construirmos nosso projeto usando o script de construção.
+
+```
+"scripts": {
+  "build": "tsc",
+  "dev": "nodemon ./src/app.ts",
+  "start": "node ./dist/app.js"
+},
+
+```
+
+No script de compilação, deve-se especificar tsc se tiver o TypeScript instalado globalmente no computador. Caso contrário, deve-se usar npx tsc. Ele irá compilar nosso projeto para JavaScript e armazená-lo dentro do diretório ./dist. Porque especificamos esse diretório como outDir no arquivo tsconfig.json.
+
+No script dev, iremos especificar o arquivo app.ts dentro do diretório src. Como é um arquivo TypeScript, o pacote nodemon também usará o pacote ts-node em segundo plano para compilá-lo.
+
+No script de início, executaremos o o arquivo app.js dentro do diretório ./dist. Só usaremos este script após a construção do nosso projeto.
+
+
+npm run build - Comando para criar o projeto.
+
+npm run dev - Este comando ativará um servidor de desenvolvimento em http://localhost:3000. Ele também reiniciará o servidor quando algo no código for alterado.
+
+npm run start - Ele iniciará o servidor de produção em http://localhost:3000 após a construção do projeto.
+
+A partir de agora, você podemos usá-lo como padrão para qualquer projeto Node.js futuro.
