@@ -31,16 +31,15 @@
 ## História Planejada do Sprint
 | Backlog Item | Atividade | Issues | Pontos | Responsável| Finalizada
 |:---|:---|:---|:--- |:---|:---|
-1- Cadastro de Provas ou Tarefas | Criar endpoint para adicionar novas provas ou tarefas na turma | #1 | 3 |[Matheus Henrique](https://github.com/fullpistoladev)| <ul><li>[ ] </li></ul>|
-1- Cadastro de Provas ou Tarefas| Exibir tela para vizualizar todas provas ou tarefas cadastradas na turma | #1 | 2 | [Lucas Fortes](https://github.com/Lucasgfortes)| <ul><li>[ ] </li></ul>|
-2- Responder provas/tarefas | Exibir tela para o aluno responder as provas ou tarefas e redirecionar para api PLN | #2 | 2 | [Lucas Fortes](https://github.com/Lucasgfortes)| <ul><li>[ ] </li></ul>|
-3- Responder provas/tarefas | Criar um endpoint que irá lidar com as respostas e expectativas de respostas das questões discursivas irá retornar a probabilidade da questão está certa ou errada. | #2 | 12 | [João Vitor ](https://github.com/JaumVitor)| <ul><li>[ ] </li></ul>|
+1- Setup cliente | adicionar setup com  react | #1 | 3 |[Matheus Henrique](https://github.com/fullpistoladev)| <ul><li>[ ] </li></ul>|
+1- Setup server  | Criar servidor da aplicaçao | #2 | 3 |[Matheus Henrique](https://github.com/fullpistoladev)| <ul><li>[ ] </li></ul>|
+1- Conexao com banco de dados | criar conexao do cliente e do servidor da aplicaçao | #3 | 3 |[Matheus Henrique](https://github.com/fullpistoladev)| <ul><li>[ ] </li></ul>|
+1- Cadastro de Provas ou Tarefas | Criar endpoint para adicionar novas provas ou tarefas na turma | #4 | 3 |[Matheus Henrique](https://github.com/fullpistoladev)| <ul><li>[ ] </li></ul>|
+1- Cadastro de Provas ou Tarefas| Exibir tela para vizualizar todas provas ou tarefas cadastradas na turma | #5 | 2 | [Lucas Fortes](https://github.com/Lucasgfortes)| <ul><li>[ ] </li></ul>|
+2- Responder provas/tarefas | Exibir tela para o aluno responder as provas ou tarefas e redirecionar para api PLN | #6 | 2 | [Lucas Fortes](https://github.com/Lucasgfortes)| <ul><li>[ ] </li></ul>|
+3- Responder provas/tarefas | Criar um endpoint que irá lidar com as respostas e expectativas de respostas das questões discursivas irá retornar a probabilidade da questão está certa ou errada. | #7 | 12 | [João Vitor ](https://github.com/JaumVitor)| <ul><li>[ ] </li></ul>|
 4- Cadastrar Professor | Criar endpoint responsável pelo armazenamento dos dados do Professor em meio persistente | #2 | 3 | [João Vitor ](https://github.com/JaumVitor)| <ul><li>[ ] </li></ul>|
-4- Cadastrar Professor | Criar tela de cadastramento do Professor | #2 | 2 | [Lucas Fortes](https://github.com/Lucasgfortes) | <ul><li>[ ] </li></ul>|
-5- Cadastrar Aluno | Criar endpoint para salvar os dados do Aluno em meio persistente | #2 | 3 | [João Vitor ](https://github.com/JaumVitor)| <ul><li>[ ] </li></ul>|
-5- Cadastrar Aluno | Exibir tela para cadastramento do aluno | #2 | 2 | [João Vitor ](https://github.com/JaumVitor)| <ul><li>[ ] </li></ul>|
-6- Cadastrar participantes | Criar endpoint responsável pela adição de novos integrantes na turma | #2 | 3 | [Matheus Henrique](https://github.com/fullpistoladev)| <ul><li>[ ] </li></ul>|
-6- Cadastrar participantes | Exibir tela para cadastramento de novos participantes na turma | #2 | 2 | [João Vitor ](https://github.com/JaumVitor)| <ul><li>[ ] </li></ul>|
+
 
 
 ## Avaliação do Desempenho
