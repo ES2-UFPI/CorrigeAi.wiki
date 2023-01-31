@@ -36,7 +36,7 @@
 1- Conexao com banco de dados | criar conexao do cliente e do servidor da aplicaçao | [#3](https://github.com/ES2-UFPI/CorrigeAi/issues/3) | 3 |[Matheus Henrique](https://github.com/fullpistoladev)| <ul><li>[ ] </li></ul>|
 1- Cadastro de Provas ou Tarefas | Criar endpoint para adicionar novas provas ou tarefas na turma | [#4](https://github.com/ES2-UFPI/CorrigeAi/issues/4) | 3 |[Matheus Henrique](https://github.com/fullpistoladev)| <ul><li>[ ] </li></ul>|
 1- Cadastro de Provas ou Tarefas| Exibir tela para vizualizar todas provas ou tarefas cadastradas na turma |[#17](https://github.com/ES2-UFPI/CorrigeAi/issues/17)  | 2 | [Lucas Fortes](https://github.com/Lucasgfortes)| <ul><li>[ ] </li></ul>|
-2- Responder provas/tarefas | Exibir tela para o aluno responder as provas ou tarefas e redirecionar para api PLN |  | 2 | [Lucas Fortes](https://github.com/Lucasgfortes)| <ul><li>[ ] </li></ul>|
+2- Responder provas/tarefas | Exibir tela para o aluno responder as provas ou tarefas e redirecionar para api PLN |[#18](https://github.com/ES2-UFPI/CorrigeAi/issues/18)  | 2 | [Lucas Fortes](https://github.com/Lucasgfortes)| <ul><li>[ ] </li></ul>|
 3- Responder provas/tarefas | Criar um endpoint que irá lidar com as respostas e expectativas de respostas das questões discursivas irá retornar a probabilidade da questão está certa ou errada. |  | 12 | [João Vitor ](https://github.com/JaumVitor)| <ul><li>[ ] </li></ul>|
 4- Cadastrar Professor | Criar endpoint responsável pelo armazenamento dos dados do Professor em meio persistente | #2 | 3 | [João Vitor ](https://github.com/JaumVitor)| <ul><li>[ ] </li></ul>|
 
