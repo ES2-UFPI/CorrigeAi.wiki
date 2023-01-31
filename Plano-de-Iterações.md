@@ -31,7 +31,7 @@
 ## História Planejada do Sprint
 | Backlog Item | Atividade | Issues | Pontos | Responsável| Finalizada
 |:---|:---|:---|:--- |:---|:---|
-1- Setup cliente | adicionar setup com  react | #1 | 3 |[Matheus Henrique](https://github.com/fullpistoladev)| <ul><li>[ ] </li></ul>|
+1- Setup cliente | adicionar setup com  react | [#1](https://github.com/ES2-UFPI/CorrigeAi/issues/1) | 3 |[Matheus Henrique](https://github.com/fullpistoladev)| <ul><li>[ ] </li></ul>|
 1- Setup server  | Criar servidor da aplicaçao | #2 | 3 |[Matheus Henrique](https://github.com/fullpistoladev)| <ul><li>[ ] </li></ul>|
 1- Conexao com banco de dados | criar conexao do cliente e do servidor da aplicaçao | #3 | 3 |[Matheus Henrique](https://github.com/fullpistoladev)| <ul><li>[ ] </li></ul>|
 1- Cadastro de Provas ou Tarefas | Criar endpoint para adicionar novas provas ou tarefas na turma | #4 | 3 |[Matheus Henrique](https://github.com/fullpistoladev)| <ul><li>[ ] </li></ul>|
