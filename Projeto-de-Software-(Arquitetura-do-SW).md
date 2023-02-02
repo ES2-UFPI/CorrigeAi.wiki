@@ -9,7 +9,7 @@ O projeto fará uso do padrão arquitetural MVC (model view controller), sendo o
 A comunicação entre os módulos é feita utilizando JSON , para aproveitar as facilidades do JavaScript e do motor Node.js .
 
 # Diagrama de implantação
-![](https://user-images.githubusercontent.com/58229572/212562890-68c874a6-1061-4543-98cb-d53c0ba1f59c.png)
+![](https://user-images.githubusercontent.com/35118969/158704403-c0c1456c-7c3d-4d32-8be4-dc976d6d205a.png)
 Na aplicação web, o cliente se comunicará com o servidor (REST API) através de requisições https. Este servidor de aplicação está aprimorado em um serviço, e irá comunicar-se com o banco de dados, que deve estar hospedado em outro servidor.
 # Definição Tecnológica
 
