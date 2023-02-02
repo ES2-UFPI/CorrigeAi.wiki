@@ -10,6 +10,7 @@ A comunicação entre os módulos é feita utilizando JSON , para aproveitar as 
 
 # Diagrama de implantação
 ![](https://user-images.githubusercontent.com/35118969/158704403-c0c1456c-7c3d-4d32-8be4-dc976d6d205a.png)
+
 Na aplicação web, o cliente se comunicará com o servidor (REST API) através de requisições https. Este servidor de aplicação está aprimorado em um serviço, e irá comunicar-se com o banco de dados, que deve estar hospedado em outro servidor.
 # Definição Tecnológica
 
