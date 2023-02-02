@@ -6,6 +6,7 @@ O projeto fará uso do padrão arquitetural MVC (model view controller), sendo o
 
 
 # Detalhamento dos módulos
+A comunicação entre os módulos é feita utilizando JSON , para aproveitar as facilidades do JavaScript e do motor Node.js .
 
 # Diagrama de implantação
 ![](https://user-images.githubusercontent.com/58229572/212562890-68c874a6-1061-4543-98cb-d53c0ba1f59c.png)
