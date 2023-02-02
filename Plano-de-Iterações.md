@@ -36,13 +36,13 @@
 1- Setup server  | Criar configuracao expressa | [#6](https://github.com/ES2-UFPI/CorrigeAi/issues/6) | 3 |[Matheus Henrique](https://github.com/fullpistoladev)| <ul><li>[x] </li></ul>|
 1- Setup server  | Criar rota basica do servidor | [#7](https://github.com/ES2-UFPI/CorrigeAi/issues/7) | 3 |[Matheus Henrique](https://github.com/fullpistoladev)| <ul><li>[x] </li></ul>|
 1- Conexao com banco de dados | criar conexao com o banco | [#10](https://github.com/ES2-UFPI/CorrigeAi/issues/10) | 3 |[Matheus Henrique](https://github.com/fullpistoladev)| <ul><li>[x] </li></ul>|
-1- Setup server  | Criar proteçao para as senhas | [#12](https://github.com/ES2-UFPI/CorrigeAi/issues/12) | 3 |[Matheus Henrique](https://github.com/fullpistoladev)| <ul><li>[x] </li></ul>|
+1- Setup server  | Criar proteçao para as senhas | [#12](https://github.com/ES2-UFPI/CorrigeAi/issues/12) | 3 |[Matheus Henrique](https://github.com/fullpistoladev)| <ul><li>[] </li></ul>|
 1- Cadastro de Provas ou Tarefas | Criar endpoint para adicionar novas provas ou tarefas na turma | [#4](https://github.com/ES2-UFPI/CorrigeAi/issues/4) | 3 |[Matheus Henrique](https://github.com/fullpistoladev)| <ul><li>[x] </li></ul>|
-1- Cadastro de Provas ou Tarefas| Exibir tela para vizualizar todas provas ou tarefas cadastradas na turma |[#17](https://github.com/ES2-UFPI/CorrigeAi/issues/17)  | 2 | [Lucas Fortes](https://github.com/Lucasgfortes)| <ul><li>[x] </li></ul>|
+1- Cadastro de Provas ou Tarefas| Exibir tela para vizualizar todas provas ou tarefas cadastradas na turma |[#17](https://github.com/ES2-UFPI/CorrigeAi/issues/17)  | 2 | [Lucas Fortes](https://github.com/Lucasgfortes)| <ul><li>[] </li></ul>|
 1- Cadastro de Provas ou Tarefas| Tela de cadastro de provas e tarefas |[#15](https://github.com/ES2-UFPI/CorrigeAi/issues/15)  | 2 | [Joao victor](https://github.com/Lucasgfortes)| <ul><li>[x] </li></ul>|
 1- Cadastro de Provas ou Tarefas| Criar questao |[#16](https://github.com/ES2-UFPI/CorrigeAi/issues/16)  | 2 | [Lucas Fortes](https://github.com/Lucasgfortes)| <ul><li>[x] </li></ul>|
-3- Responder provas/tarefas | Criar um endpoint que irá lidar com as respostas e expectativas de respostas das questões discursivas irá retornar a probabilidade da questão está certa ou errada. |[#19](https://github.com/ES2-UFPI/CorrigeAi/issues/19) | 12 | [João Vitor ](https://github.com/JaumVitor)| <ul><li>-[x] </li></ul>|
-4- Cadastrar Professor | Criar endpoint responsável pelo armazenamento dos dados do Professor em meio persistente | [#20](https://github.com/ES2-UFPI/CorrigeAi/issues/20) | 3 | [João Vitor ](https://github.com/JaumVitor)| <ul><li> -[x] </li></ul>|
+3- Responder provas/tarefas | Criar um endpoint que irá lidar com as respostas e expectativas de respostas das questões discursivas irá retornar a probabilidade da questão está certa ou errada. |[#19](https://github.com/ES2-UFPI/CorrigeAi/issues/19) | 12 | [João Vitor ](https://github.com/JaumVitor)| <ul><li>-[] </li></ul>|
+4- Cadastrar Professor | Criar endpoint responsável pelo armazenamento das tarefas cadastradas pelo professor em meio persistente | [#20](https://github.com/ES2-UFPI/CorrigeAi/issues/20) | 3 | [João Vitor ](https://github.com/JaumVitor)| <ul><li> -[x] </li></ul>|
 
 
 
