@@ -49,9 +49,9 @@
 ## Avaliação do Desempenho
 | Membro | Desempenho | Avaliação
 |:---|:---|:---|
-| Matheus Henrique | Executou com êxito suas atividades. | 1.0 |
-| JaumVitor | Executou com êxito suas atividades. | 1.0 |
-| Lucas Fortes | Executou com êxito suas atividades. | 1.0 |
+| Matheus Henrique | Executou com exito suas atividades. | 1.0 |
+| JaumVitor | Executou com exito suas atividades. | 1.0 |
+| Lucas Fortes | Executou com exito suas atividades. | 1.0 |
 
 ## Sprint Review
 
