@@ -1,4 +1,4 @@
-![](https://user-images.githubusercontent.com/58229572/212562890-68c874a6-1061-4543-98cb-d53c0ba1f59c.png)# Visao Geral
+# Visao Geral
 
 O projeto fará uso do padrão arquitetural MVC (model view controller), sendo o modelo a base de dados da aplicação, view a interface gráfica disponibilizada aos usuários e controller é o componente responsável por disparar as ações requisitadas pelos usuários.
 
