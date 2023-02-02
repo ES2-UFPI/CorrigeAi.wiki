@@ -48,7 +48,7 @@
 
 ## Avaliação do Desempenho
 | Membro | Desempenho | Avaliação
-|:---|:---|:---|
+|:---|:---Executou com êxito suas atividades.|:---|
 | ... | ... | ... |
 | ... | ... | ... |
 | ... | ... | ... |
