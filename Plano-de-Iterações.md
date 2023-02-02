@@ -49,9 +49,9 @@
 ## Avaliação do Desempenho
 | Membro | Desempenho | Avaliação
 |:---|:---|:---|
-| ... | ... | ... |
-| ... | ... | ... |
-| ... | ... | ... |
+| ... | Executou com êxito suas atividades. | ... |
+| ... | Executou com êxito suas atividades. | ... |
+| ... | Executou com êxito suas atividades. | ... |
 
 ## Sprint Review
 
