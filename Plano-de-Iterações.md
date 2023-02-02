@@ -36,7 +36,7 @@
 1- Setup server  | Criar configuracao expressa | [#6](https://github.com/ES2-UFPI/CorrigeAi/issues/6) | 3 |[Matheus Henrique](https://github.com/fullpistoladev)| <ul><li>[x] </li></ul>|
 1- Setup server  | Criar rota basica do servidor | [#7](https://github.com/ES2-UFPI/CorrigeAi/issues/7) | 3 |[Matheus Henrique](https://github.com/fullpistoladev)| <ul><li>[x] </li></ul>|
 1- Conexao com banco de dados | criar conexao com o banco | [#10](https://github.com/ES2-UFPI/CorrigeAi/issues/10) | 3 |[Matheus Henrique](https://github.com/fullpistoladev)| <ul><li>[x] </li></ul>|
-1- Setup server  | Criar proteçao para as senhas | [#12](https://github.com/ES2-UFPI/CorrigeAi/issues/12) | 3 |[Matheus Henrique](https://github.com/fullpistoladev)| <ul><li>[] </li></ul>|
+1- Setup server  | Criar proteçao para as senhas | [#12](https://github.com/ES2-UFPI/CorrigeAi/issues/12) | 3 |[Matheus Henrique](https://github.com/fullpistoladev)| <ul><li>[0] </li></ul>|
 1- Cadastro de Provas ou Tarefas | Criar endpoint para adicionar novas provas ou tarefas na turma | [#4](https://github.com/ES2-UFPI/CorrigeAi/issues/4) | 3 |[Matheus Henrique](https://github.com/fullpistoladev)| <ul><li>[x] </li></ul>|
 1- Cadastro de Provas ou Tarefas| Exibir tela para vizualizar todas provas ou tarefas cadastradas na turma |[#17](https://github.com/ES2-UFPI/CorrigeAi/issues/17)  | 2 | [Lucas Fortes](https://github.com/Lucasgfortes)| <ul><li>[] </li></ul>|
 1- Cadastro de Provas ou Tarefas| Tela de cadastro de provas e tarefas |[#15](https://github.com/ES2-UFPI/CorrigeAi/issues/15)  | 2 | [Joao victor](https://github.com/Lucasgfortes)| <ul><li>[x] </li></ul>|
