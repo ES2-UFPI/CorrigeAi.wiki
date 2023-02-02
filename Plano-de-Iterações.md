@@ -49,7 +49,7 @@
 ## Avaliação do Desempenho
 | Membro | Desempenho | Avaliação
 |:---|:---|:---|
-| Matheus Henrique | Executou com exito suas atividades. | 1.0 |
+| Mateus Henrique | Executou com exito suas atividades. | 1.0 |
 | JaumVitor | Executou com exito suas atividades. | 1.0 |
 | Lucas Fortes | Executou com exito suas atividades. | 1.0 |
 
