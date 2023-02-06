@@ -88,8 +88,8 @@
 ## Sprint Retrospective
 
 ### Problemas
+##
 
-- ...
 
 ### Ações
 
