@@ -71,17 +71,11 @@
 
 ### Implementado
 
-| Backlog Item | Atividade | Issues | Pontos | Responsável| Finalizada
-|:---|:---|:---|:--- |:---|:---|
-1- Setup cliente | adicionar setup com  react | [#1](https://github.com/ES2-UFPI/CorrigeAi/issues/1) | 3 |[Matheus Henrique](https://github.com/fullpistoladev)| <ul><li>[x] </li></ul>|
-2- Setup server  | Criar servidor da aplicaçao | [#2](https://github.com/ES2-UFPI/CorrigeAi/issues/2) | 3 |[Matheus Henrique](https://github.com/fullpistoladev)| <ul><li>[x] </li></ul>|
-3- Setup server  | Criar configuracao expressa | [#6](https://github.com/ES2-UFPI/CorrigeAi/issues/6) | 3 |[Matheus Henrique](https://github.com/fullpistoladev)| <ul><li>[x] </li></ul>|
-4- Setup server  | Criar rota basica do servidor | [#7](https://github.com/ES2-UFPI/CorrigeAi/issues/7) | 3 |[Matheus Henrique](https://github.com/fullpistoladev)| <ul><li>[x] </li></ul>|
-5- Conexao com banco de dados | criar conexao com o banco | [#10](https://github.com/ES2-UFPI/CorrigeAi/issues/10) | 3 |[Matheus Henrique](https://github.com/fullpistoladev)| <ul><li>[x] </li></ul>|
-6- Cadastro de Provas ou Tarefas | Criar endpoint para adicionar novas provas ou tarefas na turma | [#4](https://github.com/ES2-UFPI/CorrigeAi/issues/4) | 3 |[Matheus Henrique](https://github.com/fullpistoladev)| <ul><li>[x] </li></ul>|
-7- Cadastro de Provas ou Tarefas| Tela de cadastro de provas e tarefas |[#15](https://github.com/ES2-UFPI/CorrigeAi/issues/15)  | 2 | [Joao victor](https://github.com/Lucasgfortes)| <ul><li>[x] </li></ul>|
-8- Cadastro de Provas ou Tarefas| Criar questao |[#16](https://github.com/ES2-UFPI/CorrigeAi/issues/16)  | 3 | [Lucas Fortes](https://github.com/Lucasgfortes)| <ul><li>[x] </li></ul>|
-9- Cadastrar Professor | Criar endpoint responsável pelo armazenamento das tarefas cadastradas pelo professor em meio persistente | [#20](https://github.com/ES2-UFPI/CorrigeAi/issues/20) | 3 | [João Vitor ](https://github.com/JaumVitor)| <ul><li> -[x] </li></ul>|
+- Estruturação e configuraçoes  do front
+- Estruturação e configuraçoes do back do back
+- Tela de cadastro de provas e tarefas
+- Endpoint do cadastro de provas e tarefas
+
 
 ## Sprint Retrospective
 
