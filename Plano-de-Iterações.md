@@ -58,7 +58,7 @@
 ### Planejado
 
 - Criar setup com react        
-- Criar servidor da aplicaçao                               
+- Criar setup do servidor da aplicaçao                                   
 - Configurações do servidor  
 - Criar rota básica do servidor                              
 - criar conexão com o banco                                    
