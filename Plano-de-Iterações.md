@@ -90,8 +90,7 @@
 
 
 ### Ações
-
-- ...
+- Ter um cronograma e uma divisão de tarefas mais organizada a fim de otimizar o tempo da sprint.
 
 
 ***
