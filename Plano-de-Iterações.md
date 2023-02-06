@@ -72,7 +72,7 @@
 ### Implementado
 
 - Estruturação e configuraçoes  do front
-- Estruturação e configuraçoes do back do back
+- Estruturação e configuraçoes do back
 - Tela de cadastro de provas e tarefas
 - Endpoint do cadastro de provas e tarefas
 
