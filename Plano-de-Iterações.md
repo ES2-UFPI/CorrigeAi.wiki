@@ -80,11 +80,13 @@
 ## Sprint Retrospective
 
 ### Problemas
-- O Tempo disponível para a execução das atividades era bem limitado, e a falta de conhecimento da equipe prejudicou ainda mais o andamento por conta da curva de aprendizado, ou seja, tomou-se mais tempo estudando as tecnologias do que implementando-as de fato.
+- Equipe reduzida (apenas tres integrantes)
+- Falta de familiaridade com as tecnologias utilizadas por parte dos integrantes.
 
 
 ### Ações
-- Ter um cronograma e uma divisão de tarefas mais organizada a fim de otimizar o tempo da sprint.
+- Planejar melhor as próximas sprints
+- Estudar mais a stack que estamos usando para que na proxima sprint seja possível desenvolver código de forma mais ágil. 
 
 
 ***
