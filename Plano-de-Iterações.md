@@ -86,7 +86,7 @@
 ## Sprint Retrospective
 
 ### Problemas
-- ...
+- O Tempo disponível para a execução das atividades era bem limitado, e a falta de conhecimento da equipe prejudicou ainda mais o andamento por conta da curva de aprendizado, ou seja, tomou-se mais tempo estudando as tecnologias do que implementando-as de fato.
 
 
 ### Ações
