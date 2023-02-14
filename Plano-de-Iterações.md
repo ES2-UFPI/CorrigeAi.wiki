@@ -116,7 +116,7 @@
 
 | Backlog Item | Atividade | Issues | Pontos | Responsável| Finalizada
 |:---|:---|:---|:--- |:---|:---|
-1- Ambiente de desenvolvimento da API | reeconstruçao do ambiente de desenvolvimento da api com fastAPI | [#30](https://github.com/ES2-UFPI/CorrigeAi/issues/1) | 3 |[Matheus Henrique](https://github.com/fullpistoladev)| <ul><li>[x] </li></ul>|
+1- Ambiente de desenvolvimento da API | ambiente de desenvolvimento da api de PLN com fastAPI | [#30](https://github.com/ES2-UFPI/CorrigeAi/issues/1) | 3 |[Matheus Henrique](https://github.com/fullpistoladev)| <ul><li>[x] </li></ul>|
 2-  Conexão do banco de dados com API | Criar conexao do banco de dados com a API | [#31](https://github.com/ES2-UFPI/CorrigeAi/issues/2) | 3 |[Matheus Henrique](https://github.com/fullpistoladev)| <ul><li>[x] </li></ul>|
 3- Cadastramento de questoes no front end  | Corrigir cadastramento de questoes no front end | [#32](https://github.com/ES2-UFPI/CorrigeAi/issues/6) | 5 |[Matheus Henrique](https://github.com/fullpistoladev)| <ul><li>[x] </li></ul>|
 4- rota no back pra receber prova cadastrada  | Criar rota da api para receber provas cadastradas | [#33](https://github.com/ES2-UFPI/CorrigeAi/issues/7) | 5 |[Matheus Henrique](https://github.com/fullpistoladev)| <ul><li>[x] </li></ul>|
