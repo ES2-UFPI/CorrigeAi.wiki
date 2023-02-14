@@ -116,15 +116,15 @@
 
 | Backlog Item | Atividade | Issues | Pontos | Responsável| Finalizada
 |:---|:---|:---|:--- |:---|:---|
-28- Ambiente de desenvolvimento da API | ambiente de desenvolvimento da api de PLN com fastAPI | [#30](https://github.com/ES2-UFPI/CorrigeAi/issues/1) | 3 |[Matheus Henrique](https://github.com/fullpistoladev)| <ul><li>[x] </li></ul>|
+28- Ambiente de desenvolvimento da API | ambiente de desenvolvimento da api de PLN com fastAPI | [#30](https://github.com/ES2-UFPI/CorrigeAi/issues/1) | 3 |[Matheus Henrique](https://github.com/fullpistoladev)| <ul><li>[ ] </li></ul>|
 28-  Comunicação entre APIs | Criar conexao entre APIs | [#31](https://github.com/ES2-UFPI/CorrigeAi/issues/2) | 3 |[Matheus Henrique](https://github.com/fullpistoladev)| <ul><li>[x] </li></ul>|
-24- Cadastramento de questoes no front end  | Corrigir cadastramento de questoes no front end | [#32](https://github.com/ES2-UFPI/CorrigeAi/issues/6) | 5 |[Matheus Henrique](https://github.com/fullpistoladev)| <ul><li>[x] </li></ul>|
-4- rota no back pra receber prova cadastrada  | Criar rota da api para receber provas cadastradas | [#33](https://github.com/ES2-UFPI/CorrigeAi/issues/7) | 5 |[Matheus Henrique](https://github.com/fullpistoladev)| <ul><li>[x] </li></ul>|
+24- Cadastramento de questoes no front end  | Corrigir cadastramento de questoes no front end | [#32](https://github.com/ES2-UFPI/CorrigeAi/issues/6) | 5 |[Matheus Henrique](https://github.com/fullpistoladev)| <ul><li>[ ] </li></ul>|
+4- rota no back pra receber prova cadastrada  | Criar rota da api para receber provas cadastradas | [#33](https://github.com/ES2-UFPI/CorrigeAi/issues/7) | 5 |[Matheus Henrique](https://github.com/fullpistoladev)| <ul><li>[ ] </li></ul>|
 5- rota no back pra enviar provas cadastradas para os alunos | riar rota no back end para enviar provas cadastradas para os alunos | [#34](https://github.com/ES2-UFPI/CorrigeAi/issues/10) | 5 |[Matheus Henrique](https://github.com/fullpistoladev)| <ul><li>[x] </li></ul>|
 6- tela para alunos responderem a prova | Criar tela no front para alunos responderem a prova | [#35](https://github.com/ES2-UFPI/CorrigeAi/issues/12) | 3 |[Matheus Henrique](https://github.com/fullpistoladev)| <ul><li>[ ] </li></ul>|
 7- rota no back pra corrigir as questoes respondidas pelos alunos | Construir endpoint que irá corrigir as questoes automaticamente | [#36](https://github.com/ES2-UFPI/CorrigeAi/issues/4) | 5 |[Matheus Henrique](https://github.com/fullpistoladev)| <ul><li>[x] </li></ul>|
 8- tela pra exibir as provas corrigidas para o professor| Tela no front para exibir provas corrigidas ao professor |[#37](https://github.com/ES2-UFPI/CorrigeAi/issues/17)  | 5 | [Lucas Fortes](https://github.com/Lucasgfortes)| <ul><li>[ ] </li></ul>|
-9- tela no front para exibir as provas corrigidas pelos alunos | Tela no front para exibir telas corrigidas pelos alunos |[#38](https://github.com/ES2-UFPI/CorrigeAi/issues/15)  | 5 | [Joao victor](https://github.com/Lucasgfortes)| <ul><li>[x] </li></ul>|
+9- tela no front para exibir as provas corrigidas pelos alunos | Tela no front para exibir telas corrigidas pelos alunos |[#38](https://github.com/ES2-UFPI/CorrigeAi/issues/15)  | 5 | [Joao victor](https://github.com/Lucasgfortes)| <ul><li>[ ] </li></ul>|
 
 # 3º Iteração
 ...
