@@ -95,7 +95,15 @@
 # 2º Iteração
 ...
 
-***
+## Informações do Sprint
+| Descrição | Valor |
+|:--- |:--- |
+| Data de Início | 24/01/2023 |
+| Data de Término| 3/02/2023 |
+| Total de Pontos | 34 |
+| Duração | 12 dias |
+| Líder | [Joao Vitor](https://github.com/JaumVitor) |
+
 
 # 3º Iteração
 ...
