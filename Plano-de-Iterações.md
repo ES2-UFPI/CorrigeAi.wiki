@@ -115,7 +115,7 @@
 ## História Planejada do Sprint
 | Backlog Item | Atividade | Issues | Pontos | Responsável| Finalizada
 |:---|:---|:---|:--- |:---|:---|
-1- Setup cliente | adicionar setup com  react | [#1](https://github.com/ES2-UFPI/CorrigeAi/issues/1) | 3 |[Matheus Henrique](https://github.com/fullpistoladev)| <ul><li>[x] </li></ul>|
+1- Funcionalidade adicionar questoes no front end | [#1](https://github.com/ES2-UFPI/CorrigeAi/issues/1) | 3 |[Matheus Henrique](https://github.com/fullpistoladev)| <ul><li>[x] </li></ul>|
 2- Setup server  | Criar servidor da aplicaçao | [#2](https://github.com/ES2-UFPI/CorrigeAi/issues/2) | 3 |[Matheus Henrique](https://github.com/fullpistoladev)| <ul><li>[x] </li></ul>|
 3- Setup server  | Criar configuracao expressa | [#6](https://github.com/ES2-UFPI/CorrigeAi/issues/6) | 3 |[Matheus Henrique](https://github.com/fullpistoladev)| <ul><li>[x] </li></ul>|
 4- Setup server  | Criar rota basica do servidor | [#7](https://github.com/ES2-UFPI/CorrigeAi/issues/7) | 3 |[Matheus Henrique](https://github.com/fullpistoladev)| <ul><li>[x] </li></ul>|
