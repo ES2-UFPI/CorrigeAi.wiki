@@ -42,7 +42,7 @@
 9- Cadastro de Provas ou Tarefas| Tela de cadastro de provas e tarefas |[#15](https://github.com/ES2-UFPI/CorrigeAi/issues/15)  | 2 | [Joao victor](https://github.com/Lucasgfortes)| <ul><li>[x] </li></ul>|
 10- Cadastro de Provas ou Tarefas| Criar questao |[#16](https://github.com/ES2-UFPI/CorrigeAi/issues/16)  | 3 | [Lucas Fortes](https://github.com/Lucasgfortes)| <ul><li>[x] </li></ul>|
 11- Responder provas/tarefas | Criar um endpoint que irá lidar com as respostas e expectativas de respostas das questões discursivas irá retornar a probabilidade da questão está certa ou errada. |[#19](https://github.com/ES2-UFPI/CorrigeAi/issues/19) | 12 | [João Vitor ](https://github.com/JaumVitor)| <ul><li>-[ ] </li></ul>|
-12- Cadastrar Professor | Criar endpoint responsável pelo armazenamento das tarefas cadastradas pelo professor em meio persistente | [#20](https://github.com/ES2-UFPI/CorrigeAi/issues/20) | 3 | [João Vitor ](https://github.com/JaumVitor)| <ul><li> -[x] </li></ul>|
+12- Cadastrar provas e tareas | Criar endpoint responsável pelo armazenamento das tarefas cadastradas pelo professor em meio persistente | [#20](https://github.com/ES2-UFPI/CorrigeAi/issues/20) | 3 | [João Vitor ](https://github.com/JaumVitor)| <ul><li> -[x] </li></ul>|
 
 
 
@@ -116,8 +116,7 @@
 
 | Backlog Item | Atividade | Issues | Pontos | Responsável| Finalizada
 |:---|:---|:---|:--- |:---|:---|
-28 - Ambiente de desenvolvimento da API | ambiente de desenvolvimento da api de PLN com fastAPI | [#30](https://github.com/ES2-UFPI/CorrigeAi/issues/1) | 3 |[Matheus Henrique](https://github.com/fullpistoladev)| <ul><li>[ ] </li></ul>|
-28 - Comunicação entre APIs | Criar conexao entre APIs | [#31](https://github.com/ES2-UFPI/CorrigeAi/issues/2) | 3 |[Matheus Henrique](https://github.com/fullpistoladev)| <ul><li>[ ] </li></ul>|
+12- Cadastrar provas e tareas | Criar funcionalidade responsável pelo armazenamento das tarefas cadastradas pelo professor em meio persistente | [#20](https://github.com/ES2-UFPI/CorrigeAi/issues/20) | 3 | [João Vitor ](https://github.com/JaumVitor)| <ul><li> -[x] </li></ul>|
 24- Cadastramento de questoes no front end  | Corrigir cadastramento de questoes no front end | [#32](https://github.com/ES2-UFPI/CorrigeAi/issues/6) | 5 |[Matheus Henrique](https://github.com/fullpistoladev)| <ul><li>[ ] </li></ul>|
 25- rota no back pra receber prova cadastrada  | Criar rota da api para receber provas cadastradas | [#33](https://github.com/ES2-UFPI/CorrigeAi/issues/7) | 5 |[Matheus Henrique](https://github.com/fullpistoladev)| <ul><li>[ ] </li></ul>|
 27- rota no back pra enviar provas cadastradas para os alunos | riar rota no back end para enviar provas cadastradas para os alunos | [#34](https://github.com/ES2-UFPI/CorrigeAi/issues/10) | 5 |[Matheus Henrique](https://github.com/fullpistoladev)| <ul><li>[ ] </li></ul>|
