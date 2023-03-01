@@ -116,8 +116,8 @@
 
 | Backlog Item | Atividade | Issues | Pontos | Responsável| Finalizada
 |:---|:---|:---|:--- |:---|:---|
-12- Cadastrar provas e tareas | Criar funcionalidade responsável pelo armazenamento das tarefas cadastradas pelo professor em meio persistente | [#20](https://github.com/ES2-UFPI/CorrigeAi/issues/20) | 3 | [João Vitor ](https://github.com/JaumVitor)| <ul><li> -[x] </li></ul>|
 24- Cadastramento de questoes no front end  | Corrigir cadastramento de questoes no front end | [#32](https://github.com/ES2-UFPI/CorrigeAi/issues/6) | 5 |[Matheus Henrique](https://github.com/fullpistoladev)| <ul><li>[ ] </li></ul>|
+12- Cadastrar provas e tareas | Criar funcionalidade responsável pelo armazenamento das tarefas cadastradas pelo professor em meio persistente | [#32](https://github.com/ES2-UFPI/CorrigeAi/issues/20) | 3 | [João Vitor ](https://github.com/JaumVitor)| <ul><li> -[x] </li></ul>|
 25- rota no back pra receber prova cadastrada  | Criar rota da api para receber provas cadastradas no banco de dados  | [#33](https://github.com/ES2-UFPI/CorrigeAi/issues/7) | 5 |[Matheus Henrique](https://github.com/fullpistoladev)| <ul><li>[ ] </li></ul>|
 27- rota no back pra enviar provas cadastradas para os alunos | riar rota no back end para enviar provas cadastradas para os alunos | [#34](https://github.com/ES2-UFPI/CorrigeAi/issues/10) | 5 |[Matheus Henrique](https://github.com/fullpistoladev)| <ul><li>[ ] </li></ul>|
 27- tela para alunos responderem a prova | Criar tela no front para alunos responderem a prova | [#35](https://github.com/ES2-UFPI/CorrigeAi/issues/12) | 3 |[Matheus Henrique](https://github.com/fullpistoladev)| <ul><li>[ ] </li></ul>|
