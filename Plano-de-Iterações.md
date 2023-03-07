@@ -124,5 +124,34 @@
 0 - rota no back pra corrigir as questoes respondidas pelos alunos | Construir endpoint que irá corrigir as questoes automaticamente | [#36](https://github.com/ES2-UFPI/CorrigeAi/issues/4) | 5 |[Matheus Henrique](https://github.com/fullpistoladev)| <ul><li>[ ] </li></ul>|
 27 - tela pra exibir as provas e tarefas | Tela para exibir todas as provas que foram cadastradas pelo professor |[#17](https://github.com/ES2-UFPI/CorrigeAi/issues/17)  | 5 | [JaumVitor](https://github.com/)| <ul><li>[x] </li></ul>|| 
 
+## Sprint Review
+
+### Planejado
+
+- Fazer a implementação dos itens referentes a provas e tarefas
+- Formulário de cadastro das provas e tarefas para coleta dos dados (Front end)
+- Criação das rotas para lidar com cadastro das provas e tarefas (Back end)
+- Criação da rota para buscar todas as provas e tarefas cadastradas (Back end)
+- Criar tela para visualizar todas as provas que foram cadastradas (Front end)
+- Criar tela para alunos conseguirem responder as provas ou tarefas (Front end)
+
+### Implementado
+
+- Os itens do planejamento foram atendidos
+
+
+## Sprint Retrospective
+
+### Problemas
+- Equipe reduzida (apenas tres integrantes)
+- Falta de familiaridade com as tecnologias utilizadas por parte dos integrantes.
+
+
+### Ações
+- Planejar melhor as próximas sprints
+- Estudar mais a stack que estamos usando para que na proxima sprint seja possível desenvolver código de forma mais ágil. 
+- Integrar mais o time de back com o de front
+
+
 # 3º Iteração
 ...
