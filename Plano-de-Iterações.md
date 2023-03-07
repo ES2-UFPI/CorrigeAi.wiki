@@ -45,7 +45,6 @@
 12- Cadastrar provas e tareas | Criar endpoint responsável pelo armazenamento das tarefas cadastradas pelo professor em meio persistente | [#20](https://github.com/ES2-UFPI/CorrigeAi/issues/20) | 3 | [João Vitor ](https://github.com/JaumVitor)| <ul><li> -[x] </li></ul>|
 
 
-
 ## Avaliação do Desempenho
 | Membro | Desempenho | Avaliação
 |:---|:---|:---|
