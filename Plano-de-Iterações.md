@@ -152,6 +152,12 @@
 - Estudar mais a stack que estamos usando para que na proxima sprint seja possível desenvolver código de forma mais ágil. 
 - Integrar mais o time de back com o de front
 
+## Avaliação do Desempenho
+| Membro | Desempenho | Avaliação
+|:---|:---|:---|
+| Mateus Henrique | Executou com exito suas atividades. | 1.0 |
+| JaumVitor | Executou com exito suas atividades. | 1.0 |
+| Lucas Fortes | Executou com exito suas atividades. | 1.0 |
 
 # 3º Iteração
 ...
