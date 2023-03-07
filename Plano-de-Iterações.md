@@ -134,23 +134,21 @@
 - Criação da rota para buscar todas as provas e tarefas cadastradas (Back end)
 - Criar tela para visualizar todas as provas que foram cadastradas (Front end)
 - Criar tela para alunos conseguirem responder as provas ou tarefas (Front end)
+- Logica para conseguir resolver respostas dos alunos que responderam as provas ou tarefas (Back end)
 
 ### Implementado
 
-- Os itens do planejamento foram atendidos
-
+- Os itens do planejamento foram parcialmente atendidos
+- A logica para resolução das questões não foi concluída 
 
 ## Sprint Retrospective
 
 ### Problemas
-- Equipe reduzida (apenas tres integrantes)
-- Falta de familiaridade com as tecnologias utilizadas por parte dos integrantes.
-
+- Problemas para conclusão do formulário de cadastro das provas e tarefas 
 
 ### Ações
-- Planejar melhor as próximas sprints
-- Estudar mais a stack que estamos usando para que na proxima sprint seja possível desenvolver código de forma mais ágil. 
-- Integrar mais o time de back com o de front
+- Preparar design do layout das paginas e estilizar
+- Implementar próximos itens da lista do product backlog
 
 ## Avaliação do Desempenho
 | Membro | Desempenho | Avaliação
