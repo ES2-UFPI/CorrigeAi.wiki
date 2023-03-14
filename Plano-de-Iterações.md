@@ -160,18 +160,34 @@ PT-4 - tela pra exibir as provas e tarefas | Tela para exibir todas as provas qu
 # 3º Iteração
 ...
 
+## Informações do Sprint
+| Descrição | Valor |
+|:--- |:--- |
+| Data de Início | 16/03/2023 |
+| Data de Término| 28/03/2023 |
+| Total de Pontos | 34 |
+| Duração | 12 dias |
+| Líder | [Matheus Henrique](https://github.com/fullpistoladev) |
+
+## Papéis
+| Papel | Nome |
+|:---|:---|
+| Desenvolvedor e Avaliador |[João Vitor](https://github.com/JaumVitor)|
+| Desenvolvedor e Avaliador |[Matheus Henrique](https://github.com/fullpistoladev)|
+| Desenvolvedor e Avaliador |[Lucas Fortes](https://github.com/Lucasgfortes)|
+
 ## História Planejada do Sprint
 
 | Backlog Item | Atividade | Issues | Pontos | Responsável| Finalizada
 |:---|:---|:---|:--- |:---|:---|
-PT-2 - Corrigir input de cadastro de prova/tarefa | Corrigir o input de prazo no cadastro de provas e tarefas no front | [#40](https://github.com/ES2-UFPI/CorrigeAi/issues/40) | 5 | [ Jaum Vitor ](https://github.com/JaumVitor)| <ul><li> -[ ] </li></ul>|
+PT-2 - Corrigir input de cadastro de prova/tarefa | Corrigir o input de prazo no cadastro de provas e tarefas no front | [#40](https://github.com/ES2-UFPI/CorrigeAi/issues/40) | 5 | [ Lucas Fortes ](https://github.com/JaumVitor)| <ul><li> -[ ] </li></ul>|
 PT-7 - Recuperar respostas dos alunos e enviar para o banco de dados | Recuperar respostas do form dos alunos e enviar para o banco de dados  | [#41](https://github.com/ES2-UFPI/CorrigeAi/issues/41) | 5 |[Matheus Henrique](https://github.com/fullpistoladev)| <ul><li>[ ] </li></ul>|
-PT-8 - Endpoint pra corrigir as questoes respondidas pelos alunos | Construir endpoint que irá corrigir as questoes automaticamente | [#42](https://github.com/ES2-UFPI/CorrigeAi/issues/42) | 5 |[Matheus Henrique](https://github.com/fullpistoladev)| <ul><li>[ ] </li></ul>|
-PT-8 - Armazenar provas corrigidas em meio persistente | Construir endpoint que irá enviar as provas corrigidas para o banco de dados | [#43](https://github.com/ES2-UFPI/CorrigeAi/issues/43) | 5 |[Matheus Henrique](https://github.com/fullpistoladev)| <ul><li>[ ] </li></ul>|
+PT-8 - Endpoint pra corrigir as questoes respondidas pelos alunos | Construir endpoint que irá corrigir as questoes automaticamente | [#42](https://github.com/ES2-UFPI/CorrigeAi/issues/42) | 5 |[Mateus Henrique](https://github.com/fullpistoladev)| <ul><li>[ ] </li></ul>|
+PT-8 - Armazenar provas corrigidas em meio persistente | Construir endpoint que irá enviar as provas corrigidas para o banco de dados | [#43](https://github.com/ES2-UFPI/CorrigeAi/issues/43) | 5 |[Mateus Henrique](https://github.com/fullpistoladev)| <ul><li>[ ] </li></ul>|
 PT-9 - Interface para exibir prova corrigida para o professor | Construir endpoint que irá corrigir as questoes automaticamente | [#44](https://github.com/ES2-UFPI/CorrigeAi/issues/44) | 5 |[Jaum Vitor](https://github.com/fullpistoladev)| <ul><li>[ ] </li></ul>|
 PT-10 - Interface para exibir prova corrigida para o Aluno | Construir endpoint que irá corrigir as questoes automaticamente | [#45](https://github.com/ES2-UFPI/CorrigeAi/issues/45) | 5 |[Jaum Vitor](https://github.com/fullpistoladev)| <ul><li>[ ] </li></ul>|
-Turm-1 - Cadastrar nova turma | Criar endpoint para registrar uma nova turma | [#46](https://github.com/ES2-UFPI/CorrigeAi/issues/46) | 5 |[Matheus Henrique](https://github.com/fullpistoladev)| <ul><li>[ ] </li></ul>|
-Turm-2 - Endpoint pra recuperar turmas cadastradas | Endpoint responsavel por recuperar todas as turmas cadastradas | [#47](https://github.com/ES2-UFPI/CorrigeAi/issues/47) | 5 |[Matheus Henrique](https://github.com/fullpistoladev)| <ul><li>[ ] </li></ul>|
+Turm-1 - Cadastrar nova turma | Criar endpoint para registrar uma nova turma | [#46](https://github.com/ES2-UFPI/CorrigeAi/issues/46) | 5 |[Lucas Fortes](https://github.com/fullpistoladev)| <ul><li>[ ] </li></ul>|
+Turm-2 - Endpoint pra recuperar turmas cadastradas | Endpoint responsavel por recuperar todas as turmas cadastradas | [#47](https://github.com/ES2-UFPI/CorrigeAi/issues/47) | 5 |[Lucas Fortes](https://github.com/fullpistoladev)| <ul><li>[ ] </li></ul>|
 Turm-3 - Ver turmas cadastradas | Interface para vizualizar turmas que foram cadastradas  | [#48](https://github.com/ES2-UFPI/CorrigeAi/issues/48) | 5 |[Matheus Henrique](https://github.com/fullpistoladev)| <ul><li>[ ] </li></ul>|
-Turm-4 - Interface da turma | Interface para professor e aluno acessarem a turma, com operações de manipulação especifica para cada um  | [#49](https://github.com/ES2-UFPI/CorrigeAi/issues/49) | 5 |[Jaum Vitor](https://github.com/fullpistoladev)| <ul><li>[ ] </li></ul>|
+Turm-4 - Interface da turma | Interface para professor e aluno acessarem a turma, com operações de manipulação especifica para cada um  | [#49](https://github.com/ES2-UFPI/CorrigeAi/issues/49) | 5 |[Juaum](https://github.com/fullpistoladev)| <ul><li>[ ] </li></ul>|
 Turm-5 - Manipulaçao da turma  | Manipulação dos dados referentes a turma, como edição/exclusão | [#50](https://github.com/ES2-UFPI/CorrigeAi/issues/50) | 5 |[Matheus Henrique](https://github.com/fullpistoladev)| <ul><li>[ ] </li></ul>|
