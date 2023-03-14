@@ -165,9 +165,9 @@ PT-4 - tela pra exibir as provas e tarefas | Tela para exibir todas as provas qu
 |:--- |:--- |
 | Data de Início | 16/03/2023 |
 | Data de Término| 28/03/2023 |
-| Total de Pontos | 34 |
+| Total de Pontos | 55 |
 | Duração | 12 dias |
-| Líder | [Matheus Henrique](https://github.com/fullpistoladev) |
+| Líder | [Lucas Fortes](https://github.com/fullpistoladev) |
 
 ## Papéis
 | Papel | Nome |
