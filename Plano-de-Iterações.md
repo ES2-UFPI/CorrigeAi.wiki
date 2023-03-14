@@ -164,7 +164,7 @@ PT-4 - tela pra exibir as provas e tarefas | Tela para exibir todas as provas qu
 
 | Backlog Item | Atividade | Issues | Pontos | Responsável| Finalizada
 |:---|:---|:---|:--- |:---|:---|
-PT-2 - Corrigir input de cadastro de prova/tarefa | Corrigir o input de prazo no cadastro de provas e tarefas no front | [#40](https://github.com/ES2-UFPI/CorrigeAi/issues/40) | 3 | [ Jaum Vitor ](https://github.com/JaumVitor)| <ul><li> -[ ] </li></ul>|
+PT-2 - Corrigir input de cadastro de prova/tarefa | Corrigir o input de prazo no cadastro de provas e tarefas no front | [#40](https://github.com/ES2-UFPI/CorrigeAi/issues/40) | 5 | [ Jaum Vitor ](https://github.com/JaumVitor)| <ul><li> -[ ] </li></ul>|
 PT-7 - Recuperar respostas dos alunos e enviar para o banco de dados | Recuperar respostas do form dos alunos e enviar para o banco de dados  | [#41](https://github.com/ES2-UFPI/CorrigeAi/issues/41) | 5 |[Matheus Henrique](https://github.com/fullpistoladev)| <ul><li>[ ] </li></ul>|
 PT-8 - Endpoint pra corrigir as questoes respondidas pelos alunos | Construir endpoint que irá corrigir as questoes automaticamente | [#42](https://github.com/ES2-UFPI/CorrigeAi/issues/42) | 5 |[Matheus Henrique](https://github.com/fullpistoladev)| <ul><li>[ ] </li></ul>|
 PT-8 - Armazenar provas corrigidas em meio persistente | Construir endpoint que irá enviar as provas corrigidas para o banco de dados | [#43](https://github.com/ES2-UFPI/CorrigeAi/issues/43) | 5 |[Matheus Henrique](https://github.com/fullpistoladev)| <ul><li>[ ] </li></ul>|
