@@ -228,5 +228,3 @@ Turm-5 - Manipulaçao da turma  | Manipulação dos dados referentes a turma, co
 | JaumVitor | Executou com exito suas atividades. | 1.4 |
 | Lucas Fortes | Executou com exito suas atividades. | 0.2 |
 
-## Padroes de Projeto
-- Command (A aplicação possui um fraco acoplamento entre as partes)
