@@ -191,3 +191,42 @@ Turm-2 - Endpoint pra recuperar turmas cadastradas | Endpoint responsavel por re
 Turm-3 - Ver turmas cadastradas | Interface para vizualizar turmas que foram cadastradas  | [#48](https://github.com/ES2-UFPI/CorrigeAi/issues/48) | 5 |[Matheus Henrique](https://github.com/fullpistoladev)| <ul><li>[ ] </li></ul>|
 Turm-4 - Interface da turma | Interface para professor e aluno acessarem a turma, com operações de manipulação especifica para cada um  | [#49](https://github.com/ES2-UFPI/CorrigeAi/issues/49) | 5 |[Juaum](https://github.com/fullpistoladev)| <ul><li>[ ] </li></ul>|
 Turm-5 - Manipulaçao da turma  | Manipulação dos dados referentes a turma, como edição/exclusão | [#50](https://github.com/ES2-UFPI/CorrigeAi/issues/50) | 5 |[Matheus Henrique](https://github.com/fullpistoladev)| <ul><li>[ ] </li></ul>|
+
+
+## Sprint Review
+
+### Planejado
+
+- Corrigir o input de prazo no cadastro de provas e tarefas no front.
+- Recuperar respostas do form dos alunos e enviar para o banco de dados.
+- Construir endpoint que irá enviar as provas corrigidas para o banco de dados.
+- Criar Interface para exibir prova corrigida para o professor.
+- Criar endpoint para registrar uma nova turma.
+- Endpoint responsavel por recuperar todas as turmas cadastradas.
+- Criar interface para professor e aluno acessarem a turma, com operações de manipulação especifica para cada um.
+- Fazer a implementação dos itens referentes a turmas.
+
+### Implementado
+
+- Os itens do planejamento foram parcialmente atendidos
+- A logica para correcao automatica nao foi concluida 
+
+## Sprint Retrospective
+
+### Problemas
+- Problemas para realização do deploy
+- Incapacidade da implementação da integração contínua
+- Equívoco quanto ao planejamento da entrega de algumas funcionalidades em termos do tempo necessário
+### Ações
+- Preparar design do layout das paginas e estilizar
+- Implementar próximos itens da lista do product backlog
+
+## Avaliação do Desempenho
+| Membro | Desempenho | Avaliação
+|:---|:---|:---|
+| Mateus Henrique | Executou com exito suas atividades. | 1.1 |
+| JaumVitor | Executou com exito suas atividades. | 1.1 |
+| Lucas Fortes | Executou com exito suas atividades. | 0.8 |
+
+## Padroes de Projeto
+- Command (A aplicação possui um fraco acoplamento entre as partes)
