@@ -224,9 +224,9 @@ Turm-5 - Manipulaçao da turma  | Manipulação dos dados referentes a turma, co
 ## Avaliação do Desempenho
 | Membro | Desempenho | Avaliação
 |:---|:---|:---|
-| Mateus Henrique | Executou com exito suas atividades. | 1.1 |
-| JaumVitor | Executou com exito suas atividades. | 1.1 |
-| Lucas Fortes | Executou com exito suas atividades. | 0.8 |
+| Mateus Henrique | Executou com exito suas atividades. | 1.4 |
+| JaumVitor | Executou com exito suas atividades. | 1.4 |
+| Lucas Fortes | Executou com exito suas atividades. | 0.2 |
 
 ## Padroes de Projeto
 - Command (A aplicação possui um fraco acoplamento entre as partes)
