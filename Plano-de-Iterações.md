@@ -218,8 +218,8 @@ Turm-5 - Manipulaçao da turma  | Manipulação dos dados referentes a turma, co
 - Incapacidade da implementação da integração contínua
 - Equívoco quanto ao planejamento da entrega de algumas funcionalidades em termos do tempo necessário
 ### Ações
-- Preparar design do layout das paginas e estilizar
-- Implementar próximos itens da lista do product backlog
+- 
+- 
 
 ## Avaliação do Desempenho
 | Membro | Desempenho | Avaliação
