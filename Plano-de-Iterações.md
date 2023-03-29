@@ -208,8 +208,12 @@ Turm-5 - Manipulaçao da turma  | Manipulação dos dados referentes a turma, co
 
 ### Implementado
 
-- Os itens do planejamento foram parcialmente atendidos
-- A logica para correcao automatica nao foi concluida 
+- Foi corrigido o input de prazo no cadastro de provas e tarefas no front.
+- Foi criado endpoint para registrar uma nova turma.
+- Endpoint responsavel por recuperar todas as turmas cadastradas
+- Foi criado a  interface para professor e aluno acessarem a turma, com operações de manipulação especifica para cada um.
+- Feito a implementacao a implementação dos itens referentes a turmas.
+
 
 ## Sprint Retrospective
 
@@ -220,6 +224,14 @@ Turm-5 - Manipulaçao da turma  | Manipulação dos dados referentes a turma, co
 ### Ações
 - 
 - 
+
+### Padroes de projeto
+- MVC (model-view-controller)
+- Command
+
+### Testes
+- issue [#65] (https://github.com/ES2-UFPI/CorrigeAi/issues/65)
+
 
 ### Vídeo do protótipo
 https://drive.google.com/file/d/1Re5peR9Zs-rJWiHbkQoV6C6nS4Tejlcq/view?usp=drivesdk
