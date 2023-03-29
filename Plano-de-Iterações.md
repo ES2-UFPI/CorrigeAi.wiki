@@ -230,7 +230,7 @@ Turm-5 - Manipulaçao da turma  | Manipulação dos dados referentes a turma, co
 - Command
 
 ### Testes
-- issue [#65] (https://github.com/ES2-UFPI/CorrigeAi/issues/65)
+- issue [#65](https://github.com/ES2-UFPI/CorrigeAi/issues/65)
 
 
 ### Vídeo do protótipo
